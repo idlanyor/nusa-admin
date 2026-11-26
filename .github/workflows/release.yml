@@ -8,6 +8,11 @@ on:
   push:
     tags: ['*@*']
 
+# One tag push per package fires one run each; queue them so they never publish at once.
+concurrency:
+  group: release
+  cancel-in-progress: false
+
 permissions:
   contents: read
   id-token: write   # npm provenance
@@ -41,6 +46,17 @@ jobs:
               echo "$name@$version is already on npm — skipping"
             else
               echo "Publishing $name@$version"
-              (cd "$dir" && npm publish --access public --provenance)
+              # The registry can lag behind a publish from a run that just finished; a 409 then
+              # means the version is already taken, which is the outcome we wanted.
+              if (cd "$dir" && npm publish --access public --provenance) > publish.log 2>&1; then
+                cat publish.log
+              else
+                cat publish.log
+                if grep -qiE "E409|EPUBLISHCONFLICT|cannot publish over" publish.log; then
+                  echo "$name@$version was published by another run — skipping"
+                else
+                  exit 1
+                fi
+              fi
             fi
           done
