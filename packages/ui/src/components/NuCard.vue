@@ -106,10 +106,10 @@ function remove() {
   display: flex;
   flex-direction: column;
   min-width: 0;
-  border: 1px solid var(--nu-border);
+  border: 1px solid transparent;
   border-radius: var(--nu-radius);
   background: var(--nu-surface);
-  box-shadow: var(--nu-shadow-sm);
+  box-shadow: var(--nu-shadow);
 }
 .nu-card--accent { border-top: 3px solid var(--nu-c); }
 .nu-card--solid { border-color: color-mix(in srgb, var(--nu-c) 45%, var(--nu-border)); }

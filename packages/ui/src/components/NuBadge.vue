@@ -21,7 +21,7 @@ withDefaults(
   gap: 6px;
   padding: 2px 6px;
   border: 1px solid transparent;
-  border-radius: 3px;
+  border-radius: 999px;
   font-size: 11.5px;
   font-weight: 600;
   line-height: 1.3;

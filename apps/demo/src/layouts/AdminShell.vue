@@ -181,9 +181,9 @@ const notifications = [
   width: 240px;
   max-width: 100%;
   height: 32px;
-  padding: 0 6px 0 10px;
+  padding: 0 6px 0 12px;
   border: 0;
-  border-radius: var(--nu-radius-sm);
+  border-radius: 999px;
   background: color-mix(in srgb, var(--nu-text) 6%, transparent);
   color: var(--nu-text-muted);
   text-align: start;

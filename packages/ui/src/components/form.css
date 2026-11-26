@@ -14,6 +14,7 @@
   border: 1px solid var(--nu-border);
   border-radius: var(--nu-radius-sm);
   background: var(--nu-surface);
+  box-shadow: var(--nu-shadow-sm);
   transition: border-color var(--nu-transition), box-shadow var(--nu-transition);
 }
 .nu-control:hover { border-color: color-mix(in srgb, var(--nu-text) 30%, var(--nu-border)); }

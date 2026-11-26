@@ -128,11 +128,11 @@ Dark values are redefined under `:root[data-theme="dark"]`. Override on `:root` 
 --nu-text: #1c2434;
 --nu-text-muted: #64708a;
 --nu-backdrop: rgba(15, 23, 42, 0.5);
---nu-radius: 6px;
---nu-radius-sm: 4px;
---nu-shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06);
---nu-shadow: 0 1px 3px rgba(16, 24, 40, 0.07), 0 6px 16px -6px rgba(16, 24, 40, 0.1);
---nu-shadow-lg: 0 12px 40px -8px rgba(16, 24, 40, 0.28);
+--nu-radius: 14px;
+--nu-radius-sm: 10px;
+--nu-shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06), 0 1px 3px rgba(16, 24, 40, 0.08);
+--nu-shadow: 0 1px 2px rgba(16, 24, 40, 0.05), 0 4px 12px -2px rgba(16, 24, 40, 0.1), 0 16px 32px -12px rgba(16, 24, 40, 0.14);
+--nu-shadow-lg: 0 24px 60px -12px rgba(16, 24, 40, 0.3);
 --nu-font: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
 --nu-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 --nu-font-size: 14px;
@@ -140,7 +140,7 @@ Dark values are redefined under `:root[data-theme="dark"]`. Override on `:root` 
 --nu-sidebar-mini-width: 60px;
 --nu-navbar-height: 52px;
 --nu-content-padding: 16px;
---nu-transition: 0.2s ease;
+--nu-transition: 0.22s cubic-bezier(0.3, 0.7, 0.4, 1);
 --nu-sidebar-bg: #171717;
 --nu-sidebar-border: rgba(255, 255, 255, 0.07);
 --nu-sidebar-text: #a3a3a3;

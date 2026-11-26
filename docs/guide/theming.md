@@ -18,7 +18,7 @@ Hover states and soft tints are derived with `color-mix()`, so one variable per 
 
 - **Dark mode** uses neutral blacks (`#0a0a0a` background, `#171717` cards), never blue-tinted. `useTheme().setMode('light' | 'dark' | 'auto')`.
 - **Brand color at runtime:** `useTheme().setPrimary('#e11d48')`.
-- **Density:** the kit is compact by default — 6px/4px radii, 14px card padding, 16px grid gap, 32–34px controls. Tune with `--nu-radius`, `--nu-radius-sm`, `--nu-content-padding`, `--nu-navbar-height`, `--nu-sidebar-width`.
+- **Density:** the kit is compact by default — 14px/10px radii with pill buttons and badges, 14px card padding, 16px grid gap, 32–34px controls. Tune with `--nu-radius`, `--nu-radius-sm`, `--nu-content-padding`, `--nu-navbar-height`, `--nu-sidebar-width`.
 - **Charts** use their own categorical tokens `--nu-chart-1` … `--nu-chart-8` (kept apart from status colors), and maps use the sequential ramp `--nu-seq-1` … `--nu-seq-5`.
 - **Status colors:** `primary`, `secondary`, `success`, `warning`, `danger`, `info` — every component with a `color` prop accepts these.
 

@@ -55,9 +55,9 @@ const attrs = computed(() => {
   justify-content: center;
   gap: 8px;
   height: 32px;
-  padding: 0 12px;
+  padding: 0 14px;
   border: 1px solid transparent;
-  border-radius: var(--nu-radius-sm);
+  border-radius: 999px;
   font-size: 13px;
   font-weight: 600;
   line-height: 1;
@@ -68,8 +68,8 @@ const attrs = computed(() => {
   transition: background var(--nu-transition), border-color var(--nu-transition), color var(--nu-transition), box-shadow var(--nu-transition);
 }
 .nu-btn:disabled { opacity: 0.55; cursor: not-allowed; }
-.nu-btn--sm { height: 26px; padding: 0 8px; font-size: 12.5px; gap: 6px; }
-.nu-btn--lg { height: 38px; padding: 0 16px; font-size: 14px; }
+.nu-btn--sm { height: 26px; padding: 0 10px; font-size: 12.5px; gap: 6px; }
+.nu-btn--lg { height: 38px; padding: 0 18px; font-size: 14px; }
 .nu-btn--block { display: flex; width: 100%; }
 .nu-btn--square { width: 32px; padding: 0; }
 .nu-btn--square.nu-btn--sm { width: 26px; }
@@ -78,7 +78,7 @@ const attrs = computed(() => {
 .nu-btn--lg .nu-btn__icon { width: 18px; height: 18px; }
 
 .nu-btn--solid { background: var(--nu-c); color: var(--nu-on-color); box-shadow: var(--nu-shadow-sm); }
-.nu-btn--solid:hover:not(:disabled) { background: color-mix(in srgb, var(--nu-c) 88%, #000); }
+.nu-btn--solid:hover:not(:disabled) { background: color-mix(in srgb, var(--nu-c) 88%, #000); box-shadow: 0 6px 14px -6px color-mix(in srgb, var(--nu-c) 60%, transparent); }
 
 .nu-btn--soft { background: color-mix(in srgb, var(--nu-c) 13%, transparent); color: var(--nu-c); }
 .nu-btn--soft:hover:not(:disabled) { background: color-mix(in srgb, var(--nu-c) 22%, transparent); }
